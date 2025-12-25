@@ -1,9 +1,28 @@
+<div align="center">
+ 
+
+
+
+
+
+
+  <img align="left" src="https://files.catbox.moe/c88cd7.png"> ${\textsf{\color{#53669a}꒰ ✉︎ ꒱}}$
+
+${\textsf{\color{#C54B77}✩}}$ [prns.cc](https://pronouns.cc/@BIGSH0TAUTOS) ${\textsf{\color{#537f9a}//}}$ [tumblr](https://madkit.atabook.org) ${\textsf{\color{#53949a}//}}$ [spacehey](https://spacehey.com/bigshotautos)
+
+${\textsf{\color{#FF94AC}❝ A LITTLE}}$ ${\textsf{\color{#DDA7AF}BIT}}$ ${\textsf{\color{#DBBD9E}NAUGHTY,}}$ ${\textsf{\color{#FAD479}BUT HEAVENLY !! ❞}}$
+
+${\textsf{\color{#FAD479}　﹒  ◠}}$  ${\textsf{\color{#FAD479}　  ✩    }}$ ${\textsf{\color{#DBBD9E}　       ⊹    ﹒}}$ ${\textsf{\color{#DDA7AF}　  ◠}}$  ${\textsf{\color{#FF94AC}　　﹒  }}$
+
+<img src="https://files.catbox.moe/phzle3.gif"><img src="https://files.catbox.moe/f7xvxb.gif"><img src="https://files.catbox.moe/5jucpm.gif">
+
+${\textsf{\color{#FF94AC}☆}}$ ${\textsf{\color{#F09CAD}ˇ ‿ @}}$ ${\textsf{\color{#E2A5AF}᎓}}$  ${\textsf{\color{#D3ADB0}spamton}}$  ${\textsf{\color{#D3B6A9} or }}$   ${\textsf{\color{#E0C099}jamison !}}$  ${\textsf{\color{#EDCA89}﹢ 𐂯}}$  ${\textsf{\color{#7e9a53}}}$
+
+${\textsf{\color{#FAD479}☆}}$  ${\textsf{\color{#EDCA89}RP please}}$  ${\textsf{\color{#E0C099}int!}}$   ${\textsf{\color{#D3B6A9}I am always}}$  ${\textsf{\color{#E2A5AF}open for}}$  ${\textsf{\color{#FF94AC}interaction =)}}$  ${\textsf{\color{#639a53}}}$  ${\textsf{\color{#7e9a53}}}$ 
+
+${\textsf{\color{#FF94AC}☆}}$  ${\textsf{\color{#FF94AC}DNI if}}$  ${\textsf{\color{#DB7E99}:}}$   ${\textsf{\color{#E698AA}under 14,}}$  ${\textsf{\color{#E8A59D}or proship.}}$  ${\textsf{\color{#E0A572}i}}$  ${\textsf{\color{#D9A446}block}}$  ${\textsf{\color{#D1A41B}freely!}}$ 
 <p align="center">
-<img src="https://64.media.tumblr.com/289292c917dd20f644182154906113c1/472eb48a98bb8584-4d/s100x200/9717c5a539fafe1c30312b5eead5f93b78f344b3.gifv"><img src="https://64.media.tumblr.com/30aaf3f9554f61c68d1afc78b260d085/f1570ea685e21737-fb/s250x400/70c03dfad146e4ab0913680222ad2df5c45cf744.pnj"><img src="https://64.media.tumblr.com/76d53fbb82bc2f1f140608ac3032e417/756865df0c3fc38b-c0/s100x200/c94e3990f91fd96039327678cab6b6a0b982386d.pnj">
-<p align="center">
-ˇ ‿  @ ⠀⠀spamton⠀⠀ <ins>&&</ins> ⠀⠀jamison ! ﹢   𐂯
-<p align="center">
-<ins>he</ins> it  ⠀⠀ <img src="https://pixels.crd.co/assets/images/gallery68/cd89185b.gif?v=29416114">﹏⠀⠀  please int! 𖦹
-<p align="center">
-<img src="https://files.catbox.moe/ccwg2b.gif">
-<p align="center">
+  <img src="https://files.catbox.moe/0eh1dx.gif">
+</p>
+
+
